@@ -1,8 +1,8 @@
 {
   "name": "Macau Tourist Statistics",
   "version": "1.5.0",
-  "lastRun": "2026-11-23T07:17:21.555772+00:00",
-  "lastRunLocal": "2026-11-23T07:17:21.555789",
+  "lastRun": "2026-11-30T07:51:51.217071+00:00",
+  "lastRunLocal": "2026-11-30T07:51:51.217089",
   "timezone": "Asia/Shanghai",
   "dataSource": "Macau DSEC API",
   "apiUrl": "https://dsec.apigateway.data.gov.mo/public/KeyIndicator/VisitorArrivals",
